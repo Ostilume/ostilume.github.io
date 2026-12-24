@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostilume — apps for everyday life</title>
+<meta name="description" content="Ostilume is a small independent studio making thoughtful apps for everyday life: food, time and movement.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241F1A'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23D08A4A'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #FBF7F1;
+    --ink: #241F1A;
+    --muted: #6E6459;
+    --line: #E7DDD0;
+    --glow: #D08A4A;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 84px 24px 56px; }
+  .mark {
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--glow);
+    box-shadow: 0 0 0 6px rgba(208, 138, 74, .14), 0 0 36px 10px rgba(208, 138, 74, .35);
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(40px, 9vw, 58px);
+    letter-spacing: 0.01em;
+    line-height: 1.05;
+    margin: 0 0 14px;
+  }
+  .tagline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(20px, 4.6vw, 24px);
+    font-style: italic;
+    color: var(--ink);
+    margin: 0 0 28px;
+  }
+  p { margin: 0 0 18px; color: var(--ink); }
+  .muted { color: var(--muted); }
+  h2 {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 56px 0 16px;
+  }
+  ul.apps { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  ul.apps li {
+    display: flex; gap: 20px; justify-content: space-between; align-items: baseline;
+    padding: 16px 0; border-bottom: 1px solid var(--line);
+  }
+  .app-name { font-family: Georgia, "Times New Roman", serif; font-size: 20px; }
+  .app-desc { color: var(--muted); font-size: 15px; text-align: right; }
+  .light {
+    margin-top: 48px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 19px;
+    color: var(--ink);
+  }
+  footer {
+    margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    color: var(--muted); font-size: 14px;
+  }
+  a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--glow); }
+  @media (max-width: 520px) {
+    main { padding-top: 56px; }
+    ul.apps li { flex-direction: column; gap: 4px; }
+    .app-desc { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"></div>
+  <h1>Ostilume</h1>
+  <p class="tagline">Apps for everyday life, made with care.</p>
+
+  <p>Ostilume is a small independent studio. We build calm, considered apps for the things that make up a day — what we eat, how we spend our time, how we move.</p>
+
+  <h2>What we make</h2>
+  <ul class="apps">
+    <li><span class="app-name">BudgMenu</span><span class="app-desc">Weekly meal planning and food budget</span></li>
+    <li><span class="app-name">EffiTime Planner</span><span class="app-desc">Calm planning for your time</span></li>
+    <li><span class="app-name">EveryRung</span><span class="app-desc">Workouts, step by step</span></li>
+  </ul>
+
+  <p class="light">A light is always left on.</p>
+
+  <footer>
+    <span>© 2026 Ostilume</span>
+    <span><a href="mailto:hello@ostilume.com">hello@ostilume.com</a></span>
+  </footer>
+</main>
+</body>
+</html>
