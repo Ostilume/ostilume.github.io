@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostilume — Privacy Policy</title>
+<style>
+  :root {
+    --paper: #FBF7F1;
+    --ink: #241F1A;
+    --muted: #6E6459;
+    --line: #E7DDD0;
+    --glow: #B5692F;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+  a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--glow); }
+  .muted { color: var(--muted); }
+  .back { font-size: 14px; color: var(--muted); text-decoration: none; }
+  header { margin-bottom: 28px; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(32px, 7vw, 44px);
+    letter-spacing: 0.01em;
+    line-height: 1.1;
+    margin: 18px 0 8px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 1.25;
+    margin: 34px 0 10px;
+  }
+  h3 {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 44px 0 14px;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin: 20px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  code { font: 15px ui-monospace, SFMono-Regular, Menlo, monospace; background: #F1EADF; border-radius: 6px; padding: 2px 6px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+  nav a {
+    text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: #fff;
+  }
+  nav a:hover { border-color: var(--glow); color: var(--glow); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Ostilume</a>
+  <header>
+    <h1>Ostilume — Privacy Policy</h1>
+    <p class="muted">Effective date: December 28, 2026 · Ostilume</p>
+    <nav>
+      <a href="#en">English</a>
+      <a href="#ru">Русский</a>
+    </nav>
+  </header>
+
+  <section id="en">
+    <div class="card">
+      <p><strong>In short:</strong> Ostilume copies photos from your iPhone to your own Mac over your local network. The photos go directly between your devices. We do not collect, see, sell, or share your data, and we do not run any servers that receive it.</p>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>Ostilume is an iPhone app and a Mac companion app. The iPhone app sends the photos you choose from your Photos library to the Mac app running on your Mac in the same local network. There are no accounts, no cloud service of ours, no analytics, and no third-party SDKs.</p>
+
+    <h2>2. Permissions and what they are used for</h2>
+    <ul>
+      <li><strong>Photos.</strong> With your permission, the iPhone app reads photos and videos from your Photos library to copy the selected items to your Mac. Originals are not edited. Copies are stored in a folder on your Mac (by default <code>~/Pictures/Ostilume</code>) and remain under your control.</li>
+      <li><strong>Local Network.</strong> Used to find your Mac on the same Wi-Fi network (Bonjour service <code>_ostilume._tcp</code>) and transfer files directly to it. The connection is encrypted with HTTPS and a certificate pinned during pairing. Traffic stays on your local network and never passes through our servers.</li>
+      <li><strong>Camera.</strong> Optional. Used only on your iPhone to scan the pairing QR code shown by the Mac app. Frames are processed on your device for pairing and are not stored or sent to us.</li>
+      <li><strong>Background processing.</strong> On iPhone, Ostilume may continue an interrupted transfer while the app is in the background, using the system's background tasks. No data is sent anywhere except your paired Mac.</li>
+    </ul>
+
+    <h2>3. Data stored on your devices</h2>
+    <p><strong>On your Mac:</strong> the copies of your photos and videos, their metadata and a local index, plus the pairing data and TLS identity that let your iPhone connect to this Mac (in <code>~/Pictures/Ostilume</code> and <code>~/.ostilume/</code>). The Mac app only runs while you launch it, and it accepts transfers only from a paired iPhone.</p>
+    <p><strong>On your iPhone:</strong> the pairing token for your Mac and app preferences (such as theme, icon, and appearance). These stay on your device. If you use iCloud Backup, iOS may include app settings in your own device backup, which is controlled by you and Apple.</p>
+
+    <h2>4. What we do not do</h2>
+    <ul>
+      <li>We do not collect your photos, personal data, usage analytics, or diagnostics.</li>
+      <li>We do not show ads, use advertising identifiers, or track you across apps or websites.</li>
+      <li>We do not use third-party SDKs and do not sell or share data with anyone.</li>
+      <li>We do not require registration and do not ask for your email or phone number.</li>
+    </ul>
+
+    <h2>5. Your control and deletion</h2>
+    <p>You decide which photos are sent and to which Mac. To delete data: remove the library folder on your Mac (<code>~/Pictures/Ostilume</code>) and/or the <code>~/.ostilume/</code> folder; delete the iPhone app to remove its pairing token and settings; revoke Photos, Camera, or Local Network access at any time in iOS Settings. Deleting a photo on your Mac does not delete it from your iPhone, and vice versa.</p>
+
+    <h2>6. Security</h2>
+    <p>Transfers use HTTPS with a self-signed certificate whose fingerprint is pinned during pairing, so your iPhone talks only to the Mac you paired. The Mac stores only a SHA-256 hash of the iPhone's pairing token. Only the devices you paired participate in a transfer.</p>
+
+    <h2>7. Children</h2>
+    <p>Ostilume is not directed to children under 13 (or under 16 in the European Union) and does not collect personal data from anyone.</p>
+
+    <h2>8. Changes</h2>
+    <p>If this policy changes, the updated version will appear on this page with a new effective date.</p>
+
+    <h2>9. Contact</h2>
+    <p>Privacy questions: <a href="mailto:hello.ostilume@gmail.com">hello.ostilume@gmail.com</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="ru" lang="ru">
+    <h1>Политика конфиденциальности Ostilume</h1>
+    <p class="muted">Дата вступления в силу: 28 декабря 2026 г. · Ostilume</p>
+
+    <div class="card">
+      <p><strong>Коротко:</strong> Ostilume копирует фото с вашего iPhone на ваш собственный Mac по локальной сети. Фото передаются напрямую между вашими устройствами. Мы не собираем, не видим, не продаём и не передаём ваши данные и не держим серверов, которые их получают.</p>
+    </div>
+
+    <h2>1. Общее</h2>
+    <p>Ostilume — приложение для iPhone и приложение-компаньон для Mac. iPhone-приложение отправляет выбранные вами фото из медиатеки в Mac-приложение, запущенное на вашем Mac в той же локальной сети. Учётных записей нет, нашего облака нет, аналитики и сторонних SDK нет.</p>
+
+    <h2>2. Разрешения и зачем они нужны</h2>
+    <ul>
+      <li><strong>Фото.</strong> С вашего разрешения iPhone-приложение читает фото и видео из медиатеки, чтобы скопировать выбранные элементы на ваш Mac. Оригиналы не изменяются. Копии хранятся в папке на вашем Mac (по умолчанию <code>~/Pictures/Ostilume</code>) и остаются под вашим контролем.</li>
+      <li><strong>Локальная сеть.</strong> Нужна, чтобы найти ваш Mac в той же сети Wi-Fi (служба Bonjour <code>_ostilume._tcp</code>) и передать файлы напрямую. Соединение шифруется HTTPS с сертификатом, закреплённым при спаривании. Трафик идёт только по вашей локальной сети и не проходит через наши серверы.</li>
+      <li><strong>Камера.</strong> Необязательно. Используется только на iPhone, чтобы отсканировать QR-код спаривания, показанный на Mac. Кадры обрабатываются на устройстве для спаривания и не сохраняются и не отправляются нам.</li>
+      <li><strong>Фоновая обработка.</strong> На iPhone Ostilume может продолжить прерванную передачу, пока приложение в фоне, через системные фоновые задачи. Данные не отправляются никуда, кроме вашего сопряжённого Mac.</li>
+    </ul>
+
+    <h2>3. Какие данные хранятся на ваших устройствах</h2>
+    <p><strong>На вашем Mac:</strong> копии ваших фото и видео, их метаданные и локальный индекс, а также данные спаривания и TLS-идентификатор, по которым iPhone подключается к этому Mac (в <code>~/Pictures/Ostilume</code> и <code>~/.ostilume/</code>). Mac-приложение работает, только пока вы его запускаете, и принимает передачи только от сопряжённого iPhone.</p>
+    <p><strong>На вашем iPhone:</strong> токен спаривания с вашим Mac и настройки приложения (тема, иконка, оформление). Они остаются на устройстве. Если вы пользуетесь резервным копированием iCloud, iOS может включить настройки приложения в вашу собственную резервную копию, которой управляете вы и Apple.</p>
+
+    <h2>4. Чего мы не делаем</h2>
+    <ul>
+      <li>Не собираем ваши фото, персональные данные, статистику использования или диагностику.</li>
+      <li>Не показываем рекламу, не используем рекламные идентификаторы и не отслеживаем вас между приложениями и сайтами.</li>
+      <li>Не используем сторонние SDK и не продаём и не передаём данные никому.</li>
+      <li>Не требуем регистрации и не запрашиваем почту или телефон.</li>
+    </ul>
+
+    <h2>5. Ваш контроль и удаление данных</h2>
+    <p>Вы сами решаете, какие фото и на какой Mac отправлять. Чтобы удалить данные: удалите папку библиотеки на Mac (<code>~/Pictures/Ostilume</code>) и/или папку <code>~/.ostilume/</code>; удалите iPhone-приложение, чтобы стереть токен спаривания и настройки; отзовите доступ к Фото, Камере или Локальной сети в любой момент в «Настройках» iOS. Удаление фото на Mac не удаляет его с iPhone, и наоборот.</p>
+
+    <h2>6. Безопасность</h2>
+    <p>Передача идёт по HTTPS с самоподписанным сертификатом, отпечаток которого закрепляется при спаривании, поэтому iPhone общается только с тем Mac, с которым вы его сопрягли. Mac хранит только SHA-256-хеш токена iPhone. В передаче участвуют только сопряжённые вами устройства.</p>
+
+    <h2>7. Дети</h2>
+    <p>Ostilume не предназначен для детей младше 13 лет (в Европейском союзе — младше 16) и не собирает персональные данные ни от кого.</p>
+
+    <h2>8. Изменения</h2>
+    <p>Если политика изменится, обновлённая версия появится на этой странице с новой датой вступления в силу.</p>
+
+    <h2>9. Контакт</h2>
+    <p>Вопросы по конфиденциальности: <a href="mailto:hello.ostilume@gmail.com">hello.ostilume@gmail.com</a>.</p>
+  </section>
+
+  <footer>Ostilume · Your photos, at home.</footer>
+</main>
+</body>
+</html>

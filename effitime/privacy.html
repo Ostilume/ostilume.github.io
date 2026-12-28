@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EffiTime Planner — политика конфиденциальности</title>
+<style>
+  :root {
+    --paper: #F7F5EF;
+    --ink: #17181C;
+    --muted: #5C5F66;
+    --purple: #6C5CE7;
+    --border: #E6E4DE;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 2px solid var(--purple); padding-bottom: 24px; margin-bottom: 40px; }
+  .eyebrow { color: var(--purple); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; margin: 0 0 10px; }
+  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0; font-size: 18px; }
+  nav { display: flex; gap: 8px; margin: 28px 0 0; }
+  nav a {
+    text-decoration: none; color: var(--ink); font-size: 14px; font-weight: 600;
+    padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: #fff;
+  }
+  nav a:hover { border-color: var(--purple); color: var(--purple); }
+  h2 { font-size: 24px; margin: 44px 0 12px; letter-spacing: -.01em; }
+  h3 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: #fff; border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px 24px; margin: 24px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .muted { color: var(--muted); }
+  code { background: #EFEDE7; border-radius: 6px; padding: 2px 6px; font-size: 15px; }
+  a { color: var(--purple); }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 56px 0; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 56px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #131418; --ink: #F4F2EC; --muted: #A6A8AE; --border: #2C2E34; }
+    nav a, .card { background: #1B1D22; }
+    code { background: #262830; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">EffiTime Planner</p>
+    <h1>Политика конфиденциальности</h1>
+    <p class="lead">Приложение не собирает ваши данные. Ниже — что именно хранится и где.</p>
+    <nav>
+      <a href="#ru">Русский</a>
+      <a href="#en">English</a>
+    </nav>
+  </header>
+
+  <section id="ru">
+    <p class="muted">Последнее обновление: 17 ноября 2026 г.</p>
+
+    <div class="card">
+      <p><strong>Коротко:</strong> EffiTime Planner не отправляет ваши задачи и историю фокуса разработчику. Нет аналитики, рекламы и сторонних SDK. Синхронизация — только через ваш собственный iCloud и только если вы её включите.</p>
+    </div>
+
+    <h2>1. Кто мы</h2>
+    <p>EffiTime Planner — приложение для планирования задач и работы в режиме Помодоро. Разработчик — Андрей Безз, частное лицо. Связаться можно по адресу <a href="mailto:andybezziosdev@gmail.com">andybezziosdev@gmail.com</a>.</p>
+
+    <h2>2. Какие данные хранит приложение</h2>
+    <p>Всё перечисленное хранится <strong>на вашем устройстве</strong>:</p>
+    <ul>
+      <li>задачи: название, заметки, срок, важность, оценка в помодоро, фактическое время;</li>
+      <li>история фокус-сессий: длительность, привязка к задаче, время начала и завершения;</li>
+      <li>настройки: длительности таймера, тема, язык, иконка, переключатели.</li>
+    </ul>
+    <p>Мы не получаем эти данные и не имеем к ним доступа.</p>
+
+    <h2>3. Синхронизация через iCloud</h2>
+    <p>Синхронизация выключена по умолчанию. Если вы её включите, задачи и сессии сохраняются в <strong>приватной базе CloudKit</strong> вашего Apple Account. Доступ к этой базе есть только у вас: разработчик не может её прочитать. Обработку данных в iCloud регулирует <a href="https://www.apple.com/legal/privacy/">политика Apple</a>.</p>
+    <p>Отключить синхронизацию и удалить данные из iCloud можно в приложении: «Настройки» → «Аккаунт» → «Удалить данные из iCloud».</p>
+
+    <h2>4. Технические логи</h2>
+    <p>Приложение ведёт локальный журнал событий: запуск, состояние хранилища, результат синхронизации, ошибки. В журнал <strong>не записываются тексты ваших задач</strong>.</p>
+    <p>Журнал остаётся на устройстве. Он уходит разработчику только в одном случае: если вы сами нажмёте «Настройки» → «Связаться с нами» и отправите письмо — тогда файл приложится к письму. Отправка происходит через ваш почтовый клиент, вы видите её содержимое до отправки.</p>
+
+    <h2>5. Чаевые</h2>
+    <p>Добровольные чаевые оформляются как встроенные покупки Apple. Платёж обрабатывает App Store: мы не получаем и не храним данные вашей банковской карты. Чаевые ничего не разблокируют и не влияют на функции приложения.</p>
+
+    <h2>6. Чего мы не делаем</h2>
+    <ul>
+      <li>не собираем аналитику и статистику использования;</li>
+      <li>не показываем рекламу и не используем рекламные идентификаторы;</li>
+      <li>не отслеживаем вас между приложениями и сайтами;</li>
+      <li>не передаём данные третьим лицам;</li>
+      <li>не требуем регистрации и не запрашиваем почту или телефон.</li>
+    </ul>
+
+    <h2>7. Дети</h2>
+    <p>Приложение не собирает персональные данные и подходит для любого возраста. Возрастной рейтинг в App Store — 4+.</p>
+
+    <h2>8. Ваши права</h2>
+    <p>Поскольку разработчик не получает ваши данные, доступ, исправление и удаление выполняются на устройстве: удалить задачи и историю можно в «Настройках» → «Сбросить все данные», полностью — удалив приложение. Данные в iCloud удаляются отдельной командой в разделе «Аккаунт».</p>
+
+    <h2>9. Изменения</h2>
+    <p>Если политика изменится, обновлённая версия появится на этой странице с новой датой. Существенные изменения мы отметим в описании обновления приложения.</p>
+
+    <h2>10. Контакты</h2>
+    <p>Вопросы по данным и приватности: <a href="mailto:andybezziosdev@gmail.com">andybezziosdev@gmail.com</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="en">
+    <p class="eyebrow">English</p>
+    <h1 style="font-size:32px">Privacy Policy</h1>
+    <p class="muted">Last updated: November 17, 2026</p>
+
+    <div class="card">
+      <p><strong>In short:</strong> EffiTime Planner does not send your tasks or focus history to the developer. No analytics, no ads, no third-party SDKs. Sync works only through your own iCloud, and only if you enable it.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>EffiTime Planner is a task planner and pomodoro timer. The developer is Andrew Bezz, an individual. Contact: <a href="mailto:andybezziosdev@gmail.com">andybezziosdev@gmail.com</a>.</p>
+
+    <h2>2. Data stored by the app</h2>
+    <p>All of the following is stored <strong>on your device</strong>:</p>
+    <ul>
+      <li>tasks: title, notes, due date, importance, pomodoro estimate, actual time;</li>
+      <li>focus session history: duration, linked task, start and finish times;</li>
+      <li>settings: timer lengths, theme, language, icon, toggles.</li>
+    </ul>
+    <p>We never receive or access this data.</p>
+
+    <h2>3. iCloud sync</h2>
+    <p>Sync is off by default. If you enable it, tasks and sessions are stored in the <strong>private CloudKit database</strong> of your Apple Account. Only you can access that database; the developer cannot read it. Apple's handling of iCloud data is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+    <p>You can turn sync off and delete iCloud data in the app: Settings → Account → Delete data from iCloud.</p>
+
+    <h2>4. Technical logs</h2>
+    <p>The app keeps a local event log: launches, storage state, sync results, errors. <strong>Task titles are never written to the log.</strong></p>
+    <p>The log stays on the device. It reaches the developer only if you tap Settings → Contact Us and send the email yourself — the file is attached to that message. Sending goes through your own mail client, and you can review it before it leaves.</p>
+
+    <h2>5. Tips</h2>
+    <p>Optional tips are in-app purchases handled by Apple. We do not receive or store your card details. Tips unlock nothing and do not affect app features.</p>
+
+    <h2>6. What we do not do</h2>
+    <ul>
+      <li>no usage analytics;</li>
+      <li>no advertising, no advertising identifiers;</li>
+      <li>no tracking across apps or websites;</li>
+      <li>no data sharing with third parties;</li>
+      <li>no sign-up, no email or phone required.</li>
+    </ul>
+
+    <h2>7. Children</h2>
+    <p>The app collects no personal data and is suitable for all ages. App Store age rating: 4+.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Because the developer receives no data, access, correction and deletion happen on your device: delete tasks and history in Settings → Reset all data, or remove the app entirely. iCloud data is deleted by a separate command in the Account section.</p>
+
+    <h2>9. Changes</h2>
+    <p>If this policy changes, the updated version will appear on this page with a new date. Material changes will be noted in the app's release notes.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions: <a href="mailto:andybezziosdev@gmail.com">andybezziosdev@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    EffiTime Planner · © 2026 Andrew Bezz
+  </footer>
+</div>
+</body>
+</html>
