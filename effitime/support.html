@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EffiTime Planner — Support</title>
+<style>
+  :root {
+    --paper: #F7F5EF;
+    --ink: #17181C;
+    --muted: #5C5F66;
+    --purple: #6C5CE7;
+    --border: #E6E4DE;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 2px solid var(--purple); padding-bottom: 24px; margin-bottom: 40px; }
+  .eyebrow { color: var(--purple); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; margin: 0 0 10px; }
+  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lead { color: var(--muted); margin: 0; font-size: 18px; }
+  nav { display: flex; gap: 8px; margin: 28px 0 0; }
+  nav a {
+    text-decoration: none; color: var(--ink); font-size: 14px; font-weight: 600;
+    padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: #fff;
+  }
+  nav a:hover { border-color: var(--purple); color: var(--purple); }
+  h2 { font-size: 24px; margin: 44px 0 12px; letter-spacing: -.01em; }
+  h3 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { color: var(--ink); }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: #fff; border: 1px solid var(--border); border-radius: 18px;
+    padding: 22px 24px; margin: 24px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .muted { color: var(--muted); }
+  code { background: #EFEDE7; border-radius: 6px; padding: 2px 6px; font-size: 15px; }
+  a { color: var(--purple); }
+  .mail {
+    display: inline-block; margin-top: 6px; padding: 11px 16px; background: var(--purple);
+    color: #fff; border-radius: 12px; font-weight: 700; text-decoration: none;
+  }
+  footer { color: var(--muted); font-size: 14px; margin-top: 56px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #131418; --ink: #F4F2EC; --muted: #A6A8AE; --border: #2C2E34; }
+    nav a, .card { background: #1B1D22; }
+    code { background: #262830; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">EffiTime Planner</p>
+    <h1>Support</h1>
+    <p class="lead">Questions, feedback, or something not working? Email us — we read every message.</p>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="../">Ostilume</a>
+    </nav>
+  </header>
+
+  <div class="card">
+    <p>Email the developer: <a href="mailto:andybezziosdev@gmail.com">andybezziosdev@gmail.com</a></p>
+    <p><a class="mail" href="mailto:andybezziosdev@gmail.com">Email support</a></p>
+  </div>
+
+  <p>To help us respond faster, please include:</p>
+  <ul>
+    <li>app version and build (shown in Settings → About);</li>
+    <li>your iPhone model and iOS version;</li>
+    <li>what you did and what happened (steps to reproduce);</li>
+    <li>optionally, the diagnostic log: open <strong>Settings → Diagnostics</strong> and send it with the email button — you can review the log before sending. It contains technical events only and never your task titles.</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>How do I sync between devices?</h3>
+  <p>Sync is off by default. Turn on iCloud for EffiTime Planner in <strong>iOS Settings → Apple ID → iCloud</strong> and enable sync in the app's Account section. Both devices must be signed in to the same Apple ID. Your tasks and focus history are stored in your private CloudKit database — the developer cannot read it.</p>
+
+  <h3>How do I delete my data?</h3>
+  <p>To clear everything on the device, go to <strong>Settings → Reset all data</strong>. To remove the iCloud copy as well, use <strong>Settings → Account → Delete data from iCloud</strong>. Deleting the app removes local data.</p>
+
+  <h3>Do I need an account?</h3>
+  <p>No. EffiTime Planner has no sign-up and no developer account. Because there is no account, deleted tasks cannot be recovered by us — keep iCloud sync on if you want a copy in your iCloud.</p>
+
+  <h3>I don’t get timer alerts or notifications</h3>
+  <p>Check that notifications are allowed in <strong>iOS Settings → Notifications → EffiTime Planner</strong>, and that sounds/alerts are enabled in the app's settings. Focus sessions are restored after a relaunch.</p>
+
+  <h3>How do tips work?</h3>
+  <p>Tips are optional consumable in-app purchases that support development. They unlock nothing and do not affect features; consumables are not restorable. Payments are handled by Apple — refunds are requested at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+
+  <h3>How do I change language, theme, or app icon?</h3>
+  <p>Open <strong>Settings</strong> — language, theme (system, light, dark) and icon are applied immediately, without restarting the app.</p>
+
+  <h3>What data does the app collect?</h3>
+  <p>None. No analytics, no ads, no third-party SDKs. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+  <footer>EffiTime Planner · © 2026 Andrew Bezz · <a href="privacy.html">Privacy Policy</a></footer>
+</div>
+</body>
+</html>

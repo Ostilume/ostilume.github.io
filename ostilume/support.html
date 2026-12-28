@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostilume — Support</title>
+<style>
+  :root {
+    --paper: #FBF7F1;
+    --ink: #241F1A;
+    --muted: #6E6459;
+    --line: #E7DDD0;
+    --glow: #B5692F;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+  a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--glow); }
+  .muted { color: var(--muted); }
+  .back { font-size: 14px; color: var(--muted); text-decoration: none; }
+  header { margin-bottom: 28px; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(32px, 7vw, 44px);
+    letter-spacing: 0.01em;
+    line-height: 1.1;
+    margin: 18px 0 8px;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 1.25;
+    margin: 34px 0 10px;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin: 20px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  code { font: 15px ui-monospace, SFMono-Regular, Menlo, monospace; background: #F1EADF; border-radius: 6px; padding: 2px 6px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+  nav a {
+    text-decoration: none; font-size: 14px; font-weight: 600;
+    padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: #fff;
+  }
+  nav a:hover { border-color: var(--glow); color: var(--glow); }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Ostilume</a>
+  <header>
+    <h1>Ostilume — Support</h1>
+    <p class="muted">Your photos, at home on your Mac.</p>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="../">Ostilume</a>
+    </nav>
+  </header>
+
+  <div class="card">
+    <p>Questions, feedback, or something not working? Email us at <a href="mailto:hello.ostilume@gmail.com">hello.ostilume@gmail.com</a> — we read every message.</p>
+  </div>
+
+  <p>To help us respond faster, please include:</p>
+  <ul>
+    <li>your iPhone model and iOS version, and your Mac model and macOS version;</li>
+    <li>which app you are writing about — the iPhone app or the Mac app — and its version;</li>
+    <li>what you did and what happened (steps to reproduce);</li>
+    <li>a screenshot or screen recording if possible (avoid including private photos).</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>How do I pair my iPhone with my Mac?</h3>
+  <p>Open the Ostilume app on your Mac and open its pairing window — it shows a QR code and a one-time code. Keep your iPhone and Mac on the same Wi-Fi network, open the iPhone app and scan the QR code with its button. Allow Local Network access on iPhone when iOS asks. Only devices you pair this way can exchange photos.</p>
+
+  <h3>My iPhone can’t find my Mac</h3>
+  <ul>
+    <li>Make sure both devices are on the same Wi-Fi network, not a guest network; some routers isolate devices from each other.</li>
+    <li>Check <strong>iOS Settings → Ostilume → Local Network</strong> is enabled.</li>
+    <li>The Ostilume Mac app must be running with its pairing window or server active.</li>
+    <li>Try closing and reopening both apps, then pair again with a fresh code (codes are one-time and expire).</li>
+  </ul>
+
+  <h3>Why are my photos not appearing on the Mac?</h3>
+  <ul>
+    <li>Check <strong>iOS Settings → Ostilume → Photos</strong> — the iPhone app needs permission to read the photos you selected.</li>
+    <li>The Mac must stay awake during a transfer, and both apps should be open. If iOS pauses a transfer in the background, reopen the iPhone app to continue.</li>
+    <li>Make sure your Mac has enough free disk space and check the library folder setting in the Mac app.</li>
+  </ul>
+
+  <h3>Where are my photos stored?</h3>
+  <p>By default the Mac app keeps a copy in <code>~/Pictures/Ostilume</code> (the folder can be changed in the Mac app's settings). Photos also stay in your iPhone's Photos library — Ostilume copies them and never deletes or edits the originals. Network pairing data and the local index live in <code>~/.ostilume/</code>.</p>
+
+  <h3>How do I unpair or reset?</h3>
+  <p>To remove the pairing, remove the link in the app or delete the iPhone app (this clears its pairing token and settings). On the Mac, quitting the app stops the server; to reset all pairing data and the index, delete <code>~/.ostilume/</code>. Deleting the library folder removes the copied photos from your Mac — your iPhone originals are untouched.</p>
+
+  <h3>Is my data sent anywhere?</h3>
+  <p>No. Photos travel directly from your iPhone to your Mac over your local network, encrypted with HTTPS and a certificate pinned during pairing. There are no accounts, no developer servers, no analytics and no third-party SDKs. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+  <footer>Ostilume · Your photos, at home. · <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
